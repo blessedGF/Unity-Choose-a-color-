@@ -1,0 +1,1 @@
+The arcade game "Choose the Right Color" is created on the Unity engine. The game features third-person character control. It also includes cloud saves from Yandex Games. The game allows players to customize their characters using in-game currency.
